@@ -6,7 +6,15 @@ This is a demo of generating images with AI.
 
 [Big Prompt](bigprompt.md)
 
+![photo-bigprompt.jpg](photo-bigprompt.jpg)
+
+![visual-bigprompt.jpg](visual-bigprompt.jpg)
+
 ![lambaFunctions.jpg](lambaFunctions.jpg)
+
+![3d-bigprompt.jpg](3d-bigprompt.jpg)
+
+![lineart-bigprompt.jpg](lineart-bigprompt.jpg)
 
 ## WebSocket communication intialization and passing of data
 
