@@ -2,6 +2,12 @@
 
 This is a demo of generating images with AI.
 
+## Big prompt
+
+[Big Prompt](bigprompt.md)
+
+![lambaFunctions.jpg](lambaFunctions.jpg)
+
 ## WebSocket communication intialization and passing of data
 
 ### Visual
@@ -42,6 +48,10 @@ _Same prompt. Totally different results_
 ### 3D Render
 
 ![websocket-3d.jpg](websocket-3d.jpg)
+
+### Comic
+
+![websocket-comic.jpg](websocket-comic.jpg)
 
 ## The glory of God is intelligence
 
