@@ -45,6 +45,10 @@ You are interviewing to show that you are properly prepared to successfully comp
 - Demonstrates the commitment to succeed
 
 
+## Final Instructions
+
+Don't Cheat! We will know.
+
 ## Assessment Definition
 
 ```json
@@ -57,6 +61,6 @@ You are interviewing to show that you are properly prepared to successfully comp
   "practiceMode": true,
   "finalMode": true,
   "learningOutcomes": "- Demonstrates the necessary preparation\n- Demonstrates the commitment to succeed\n",
-  "finalInstructions": ""
+  "finalInstructions": "Don't Cheat! We will know."
 }
 ```
