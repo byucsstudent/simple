@@ -3,7 +3,7 @@
 **Discipline:** Software Engineering
 **Job title:** Full stack developer
 **Difficulty:** 2 / 5
-**Modes:** Practice
+**Modes:** Practice, Final
 
 ## Job Description
 
@@ -34,7 +34,8 @@ Looking for an entry level position on our development team.
   "jobDescription": "Looking for an entry level position on our development team.\n\n- React\n- Supabase with a focus on authentication and RLS\n- SPAs\n- Customer interactions\n- DevOps\n- Extensive use of AI for development and deployment\n- $120K with benefits\n- Must relocate to Texas",
   "difficulty": 2,
   "practiceMode": true,
-  "finalMode": false,
-  "learningOutcomes": "- Respond correctly to technical questions for all technologies in the job description\n- Demonstrate curiosity and creativity\n- Demonstrate collaboration skills"
+  "finalMode": true,
+  "learningOutcomes": "- Respond correctly to technical questions for all technologies in the job description\n- Demonstrate curiosity and creativity\n- Demonstrate collaboration skills",
+  "finalInstructions": ""
 }
 ```
