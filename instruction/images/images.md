@@ -143,7 +143,7 @@ _Same prompt. Totally different results_
 ![question-watercolor.jpg](question-watercolor.jpg)
 
 ### Acrylic
-
+![question-acrylic.jpg](question-acrylic.jpg)
 
 ## For whosoever will save his life shall lose it: and whosoever will lose his life for my sake shall find it.
 
