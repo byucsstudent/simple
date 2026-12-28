@@ -142,8 +142,13 @@ _Same prompt. Totally different results_
 
 ![question-watercolor.jpg](question-watercolor.jpg)
 
+### Acrylic
+
 
 ## For whosoever will save his life shall lose it: and whosoever will lose his life for my sake shall find it.
+
+### Acrylic
+![forsake-acryic.jpg](forsake-acryic.jpg)
 
 ### Photo
 ![foresake.jpg](foresake.jpg)
