@@ -5,7 +5,7 @@
 
 
 ## The Nautical Roots of the Fish Taco
-test
+
 The history of the fish taco is a fascinating study of cultural fusion and coastal geography. While corn tortillas have been a staple of the Mesoamerican diet for millennia, the specific iteration known as the "fish taco" (or *taco de pescado*) traces its most significant evolution to the coastal regions of Baja California, Mexico. Long before it became a global street food phenomenon, indigenous peoples along the Sea of Cortez and the Pacific Coast utilized the abundant marine life—specifically white-fleshed fish—as their primary protein source, wrapping grilled catches in hand-pressed masa.
 
 The modern "Ensenada-style" fish taco, characterized by its crispy battered exterior, is widely believed to have emerged in the mid-20th century. This specific style was heavily influenced by Japanese fishermen who settled in the Baja region. They introduced the technique of tempura frying, which local street vendors adapted using local ingredients like beer-based batters. This cross-cultural exchange transformed the simple grilled fish taco into the crunchy, cream-topped delicacy recognized today.
